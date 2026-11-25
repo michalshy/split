@@ -1,0 +1,3 @@
+add_executable(split_unit_tests host_test.cpp agent_test.cpp)
+target_link_libraries(split_unit_tests PRIVATE split_host_core split_agent Catch2::Catch2WithMain)
+catch_discover_tests(split_unit_tests)

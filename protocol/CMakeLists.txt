@@ -1,0 +1,3 @@
+add_library(split_protocol INTERFACE)
+target_include_directories(split_protocol INTERFACE include)
+target_compile_features(split_protocol INTERFACE cxx_std_17)
