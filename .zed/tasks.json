@@ -1,0 +1,47 @@
+[
+  {
+    "label": "split: configure (linux-dev)",
+    "command": "cmake --preset linux-dev",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: build (linux-dev)",
+    "command": "cmake --build --preset linux-dev",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: test (linux-dev)",
+    "command": "cmake --build --preset linux-dev && ctest --preset linux-dev",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: configure (msvc)",
+    "command": "cmake --preset msvc",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: build (msvc)",
+    "command": "cmake --build --preset msvc",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: test (msvc)",
+    "command": "cmake --build --preset msvc && ctest --preset msvc",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: configure (clang-cl)",
+    "command": "cmake --preset clang-cl",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: build (clang-cl)",
+    "command": "cmake --build --preset clang-cl",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "split: test (clang-cl)",
+    "command": "cmake --build --preset clang-cl && ctest --preset clang-cl",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]
