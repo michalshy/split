@@ -47,7 +47,7 @@
       "inherits": "base",
       "cacheVariables": {
         "CMAKE_CXX_COMPILER": "clang-cl",
-        "CMAKE_LINKER_TYPE": "LLD"
+        "CMAKE_LINKER": "lld-link"
       }
     }
   ],
