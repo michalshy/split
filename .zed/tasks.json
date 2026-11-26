@@ -16,32 +16,32 @@
   },
   {
     "label": "split: configure (msvc)",
-    "command": "cmake --preset msvc",
+    "command": "& \"$env:VSINSTALLDIR\\Common7\\Tools\\Launch-VsDevShell.ps1\" -Arch amd64 -SkipAutomaticLocation | Out-Null; cmake --preset msvc",
     "cwd": "$ZED_WORKTREE_ROOT"
   },
   {
     "label": "split: build (msvc)",
-    "command": "cmake --build --preset msvc",
+    "command": "& \"$env:VSINSTALLDIR\\Common7\\Tools\\Launch-VsDevShell.ps1\" -Arch amd64 -SkipAutomaticLocation | Out-Null; cmake --build --preset msvc",
     "cwd": "$ZED_WORKTREE_ROOT"
   },
   {
     "label": "split: test (msvc)",
-    "command": "cmake --build --preset msvc && ctest --preset msvc",
+    "command": "& \"$env:VSINSTALLDIR\\Common7\\Tools\\Launch-VsDevShell.ps1\" -Arch amd64 -SkipAutomaticLocation | Out-Null; cmake --build --preset msvc && ctest --preset msvc",
     "cwd": "$ZED_WORKTREE_ROOT"
   },
   {
     "label": "split: configure (clang-cl)",
-    "command": "cmake --preset clang-cl",
+    "command": "& \"$env:VSINSTALLDIR\\Common7\\Tools\\Launch-VsDevShell.ps1\" -Arch amd64 -SkipAutomaticLocation | Out-Null; cmake --preset clang-cl",
     "cwd": "$ZED_WORKTREE_ROOT"
   },
   {
     "label": "split: build (clang-cl)",
-    "command": "cmake --build --preset clang-cl",
+    "command": "& \"$env:VSINSTALLDIR\\Common7\\Tools\\Launch-VsDevShell.ps1\" -Arch amd64 -SkipAutomaticLocation | Out-Null; cmake --build --preset clang-cl",
     "cwd": "$ZED_WORKTREE_ROOT"
   },
   {
     "label": "split: test (clang-cl)",
-    "command": "cmake --build --preset clang-cl && ctest --preset clang-cl",
+    "command": "& \"$env:VSINSTALLDIR\\Common7\\Tools\\Launch-VsDevShell.ps1\" -Arch amd64 -SkipAutomaticLocation | Out-Null; cmake --build --preset clang-cl && ctest --preset clang-cl",
     "cwd": "$ZED_WORKTREE_ROOT"
   }
 ]
