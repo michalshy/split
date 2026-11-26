@@ -1,10 +1,11 @@
-#include <split/split.hpp>
-
-#include <split/protocol.hpp>
+#include "split/protocol.h"
+#include "split/split.h"
 
 namespace split {
 
-bool init() { return true; }
+bool init() {
+    return true;
+}
 
 void sync() {}
 

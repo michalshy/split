@@ -1,5 +1,4 @@
-#include <split/split.hpp>
-
+#include "split/split.h"
 #include <catch2/catch_test_macros.hpp>
 
 TEST_CASE("agent init, sync and shutdown run without a host") {
